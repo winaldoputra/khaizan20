@@ -1,10 +1,12 @@
 CACHE MANIFEST
-# v2 - WR GAMEBOX redesign 2026-12-16
+# v3 - WR GAMEBOX background and logo 2026-12-16
 # Generated on 2026-12-07 13:05:07.668981
 
 CACHE:
 cache.html
 index.html
+assets/background.webp
+assets/wrgamebox.webp
 src/userland.js
 src/kernel.js
 src/worker.js
